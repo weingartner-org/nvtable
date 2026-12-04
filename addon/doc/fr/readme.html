@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>NVTable</title><style>body{font-family:sans-serif;max-width:50em;margin:auto;line-height:1.5}table{border-collapse:collapse}td,th{border:1px solid #888;padding:.3em .6em;text-align:left}code{font-size:1.1em;white-space:pre-wrap}</style></head><body><h1>NVTable</h1>
+<p>Bien comprendre les tableaux, avec la parole <strong>et</strong> l'afficheur braille, sur le Web, dans Word et dans Excel.</p>
+<h2>L'idée en une phrase</h2>
+<p>Sur l'afficheur braille la place manque, en parole c'est le temps. On règle donc <strong>séparément</strong> pour chacun si les en-têtes et la position apparaissent : <strong>désactivé</strong>, <strong>au changement</strong> ou <strong>toujours</strong>.</p>
+<h2>Les touches</h2>
+<table>
+<tr><th>Touche</th><th>Ce qui se passe</th></tr>
+<tr><td>NVDA+Alt+B</td><td>Changer la vue braille : <strong>cellule → ligne → colonne</strong></td></tr>
+<tr><td>NVDA+Alt+Maj+B</td><td>En-têtes sur l'afficheur braille : au changement → toujours → désactivé</td></tr>
+<tr><td>NVDA+Alt+W</td><td><strong>Où suis-je ?</strong> Tous les en-têtes, la position et le contenu (dans Excel aussi la formule). Deux fois : lire dans une fenêtre.</td></tr>
+<tr><td>NVDA+Alt+F</td><td>Excel : annoncer la formule de la cellule. Deux fois : la lire dans une fenêtre.</td></tr>
+</table>
+<p>Toutes les touches se modifient dans menu NVDA → Préférences → Gestes de commandes → NVTable.</p>
+<p>Pour se déplacer, les touches habituelles de NVDA :</p>
+<ul>
+<li>Ctrl+Alt+flèches sur le Web et dans Word</li>
+<li>Flèches dans Excel</li>
+</ul>
+<h2>Ce qu'affiche le braille</h2>
+<p>Exemple : tableau de notes, cellule « Ben » / « Maths » avec la valeur 4.</p>
+<table>
+<tr><th>Vue</th><th>Afficheur braille</th><th>Comment le lire</th></tr>
+<tr><td>Cellule, en-têtes toujours</td><td><code>l3c2 Ben Maths: 4</code></td><td>Ligne 3, colonne 2, en-tête de ligne Ben, de colonne Maths, contenu 4</td></tr>
+<tr><td>Cellule, au changement, après être descendu</td><td><code>Ben: 4</code></td><td>Seulement le nouvel en-tête de ligne ; la colonne est la même</td></tr>
+<tr><td>Ligne</td><td><code>Ben: 4 | 2 | 2</code></td><td>D'abord l'en-tête de ligne, puis toutes les valeurs. Le curseur (points 7 et 8) est au début de la cellule active.</td></tr>
+<tr><td>Colonne</td><td><code>Maths: 2 | 4 | 1</code></td><td>D'abord l'en-tête de colonne, puis toutes les valeurs</td></tr>
+<tr><td>Excel avec formule</td><td><code>E3 Ben Total: 8 =SOMME(B3:D3)</code></td><td>La formule suit le résultat</td></tr>
+</table>
+<ul>
+<li>Les deux-points séparent les en-têtes du contenu.</li>
+<li>Les cellules sont séparées par une barre verticale avec une espace avant et après. C'est modifiable.</li>
+</ul>
+<p><strong>Curseurs éclairs :</strong> dans la vue ligne ou colonne, le curseur éclair au-dessus d'une valeur mène directement à cette cellule.</p>
+<h2>Profils</h2>
+<p>Menu NVDA → Préférences → Paramètres → catégorie <strong>NVTable</strong>.</p>
+<table>
+<tr><th>Profil</th><th>Parole</th><th>Afficheur braille</th></tr>
+<tr><td><strong>Apprentissage</strong> (par défaut)</td><td>En-têtes au changement, position au changement</td><td>En-têtes <strong>toujours</strong>, position toujours</td></tr>
+<tr><td><strong>Fluide</strong></td><td>En-têtes au changement, position seulement sans en-têtes</td><td>En-têtes <strong>au changement</strong>, position seulement sans en-têtes</td></tr>
+<tr><td><strong>Personnalisé</strong></td><td>En-tête de ligne, de colonne et coordonnées réglés un par un</td><td>de même</td></tr>
+</table>
+<p>Autres réglages sur cette page :</p>
+<ul>
+<li>Excel : afficher la formule sur l'afficheur braille</li>
+<li>Séparateur entre les cellules (barre verticale, points 4-5-6, espaces)</li>
+<li>Deviner les en-têtes quand aucun n'est défini</li>
+</ul>
+<p>NVDA+Alt+Maj+B passe automatiquement au profil « Personnalisé ».</p>
+<h2>D'où NVTable tire les en-têtes</h2>
+<table>
+<tr><th>Où</th><th>Sûr</th><th>Deviné</th></tr>
+<tr><td>Web</td><td>vraies cellules d'en-tête de la page</td><td>tableaux sans en-têtes : première ligne ou colonne, si elle ne contient que du texte et le reste des nombres</td></tr>
+<tr><td>Word</td><td>ligne d'en-tête, en-têtes définis avec NVDA+Maj+C/R (non transmis dans les documents Word récents lors des essais)</td><td>comme sur le Web</td></tr>
+<tr><td>Excel</td><td>en-têtes définis avec NVDA+Maj+C/R, <strong>vrai tableau Excel</strong> (Insertion → Tableau), <strong>ligne ou colonne figée</strong></td><td>première ligne ou colonne de la zone de données, si elle ne contient que du texte et le reste des nombres</td></tr>
+</table>
+<p>Dans Excel, les en-têtes détectés sont aussi <strong>annoncés</strong>. Sur le Web et dans Word, les en-têtes devinés n'apparaissent qu'en braille et dans « Où suis-je ? ».</p>
+<h2>Signaler un problème</h2>
+<p>Menu NVDA → Outils → <strong>NVTable : signaler un problème</strong>. Décrivez ce qui s'est passé et appuyez sur <strong>Envoyer</strong>. Vous pouvez indiquer un e-mail pour des questions. Sont joints : les versions du module, de NVDA et de Windows, la langue, la plage braille et le synthétiseur. Les erreurs du journal NVDA ne sont jointes que si vous cochez la case. Une touche peut être attribuée dans Gestes de commandes → NVTable.</p>
+<h2>Langues</h2>
+<p>NVTable existe en français, allemand, anglais, espagnol et italien et suit la langue réglée dans NVDA. Pour toute autre langue, c'est l'anglais.</p>
+<h2>Limites connues (version 0.2)</h2>
+<ul>
+<li>Excel uniquement avec la prise en charge Excel standard de NVDA. L'option « Utiliser UIA pour Excel » doit être désactivée (réglage d'origine).</li>
+<li>Lignes ou colonnes longues : 50 cellules au maximum dans la vue.</li>
+<li>Les cellules fusionnées et les tableaux imbriqués ne sont pas encore testés à fond.</li>
+<li>Juste après un message (par exemple « Vue ligne »), le premier curseur éclair ne fait que fermer le message. C'est le comportement normal de NVDA.</li>
+</ul></body></html>

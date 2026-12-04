@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>NVTable</title><style>body{font-family:sans-serif;max-width:50em;margin:auto;line-height:1.5}table{border-collapse:collapse}td,th{border:1px solid #888;padding:.3em .6em;text-align:left}code{font-size:1.1em;white-space:pre-wrap}</style></head><body><h1>NVTable</h1>
+<p>Capire bene le tabelle, con la voce <strong>e</strong> il display Braille, nel Web, in Word e in Excel.</p>
+<h2>L'idea in una frase</h2>
+<p>Sul display Braille manca lo spazio, nella voce manca il tempo. Per questo si decide <strong>separatamente</strong> per ciascuno se compaiono le intestazioni e la posizione: <strong>disattivato</strong>, <strong>al cambio</strong> o <strong>sempre</strong>.</p>
+<h2>I tasti</h2>
+<table>
+<tr><th>Tasto</th><th>Cosa succede</th></tr>
+<tr><td>NVDA+Alt+B</td><td>Cambia la vista Braille: <strong>cella → riga → colonna</strong></td></tr>
+<tr><td>NVDA+Alt+Maiusc+B</td><td>Intestazioni sul display Braille: al cambio → sempre → disattivato</td></tr>
+<tr><td>NVDA+Alt+W</td><td><strong>Dove sono?</strong> Tutte le intestazioni, posizione e contenuto (in Excel anche la formula). Due volte: leggere in una finestra.</td></tr>
+<tr><td>NVDA+Alt+F</td><td>Excel: leggi la formula della cella. Due volte: leggerla in una finestra.</td></tr>
+</table>
+<p>Tutti i tasti si possono cambiare in menu NVDA → Preferenze → Gesti e tasti di immissione → NVTable.</p>
+<p>Per spostarsi si usano i soliti tasti di NVDA:</p>
+<ul>
+<li>Ctrl+Alt+frecce nel Web e in Word</li>
+<li>Frecce in Excel</li>
+</ul>
+<h2>Cosa mostra il display Braille</h2>
+<p>Esempio: tabella dei voti, cella «Ben» / «Mate» con il valore 4.</p>
+<table>
+<tr><th>Vista</th><th>Display Braille</th><th>Come si legge</th></tr>
+<tr><td>Cella, intestazioni sempre</td><td><code>r3c2 Ben Mate: 4</code></td><td>Riga 3, colonna 2, intestazione di riga Ben, di colonna Mate, contenuto 4</td></tr>
+<tr><td>Cella, al cambio, dopo essere scesi</td><td><code>Ben: 4</code></td><td>Solo la nuova intestazione di riga; la colonna è la stessa</td></tr>
+<tr><td>Riga</td><td><code>Ben: 4 | 2 | 2</code></td><td>Prima l'intestazione di riga, poi tutti i valori. Il cursore (punti 7 e 8) è all'inizio della cella corrente.</td></tr>
+<tr><td>Colonna</td><td><code>Mate: 2 | 4 | 1</code></td><td>Prima l'intestazione di colonna, poi tutti i valori</td></tr>
+<tr><td>Excel con formula</td><td><code>E3 Ben Totale: 8 =SOMMA(B3:D3)</code></td><td>La formula segue il risultato</td></tr>
+</table>
+<ul>
+<li>I due punti separano le intestazioni dal contenuto.</li>
+<li>Le celle sono separate da una barra verticale con uno spazio prima e dopo. Si può cambiare.</li>
+</ul>
+<p><strong>Cursor routing:</strong> nella vista riga o colonna, il tasto sopra un valore porta direttamente a quella cella.</p>
+<h2>Profili</h2>
+<p>Menu NVDA → Preferenze → Impostazioni → categoria <strong>NVTable</strong>.</p>
+<table>
+<tr><th>Profilo</th><th>Voce</th><th>Display Braille</th></tr>
+<tr><td><strong>Apprendimento</strong> (predefinito)</td><td>Intestazioni al cambio, posizione al cambio</td><td>Intestazioni <strong>sempre</strong>, posizione sempre</td></tr>
+<tr><td><strong>Scorrevole</strong></td><td>Intestazioni al cambio, posizione solo senza intestazioni</td><td>Intestazioni <strong>al cambio</strong>, posizione solo senza intestazioni</td></tr>
+<tr><td><strong>Personalizzato</strong></td><td>Intestazione di riga, di colonna e coordinate una per una</td><td>lo stesso</td></tr>
+</table>
+<p>Altre opzioni in questa pagina:</p>
+<ul>
+<li>Excel: mostra la formula sul display Braille</li>
+<li>Separatore tra le celle (barra verticale, punti 4-5-6, spazi)</li>
+<li>Indovina le intestazioni quando non sono definite</li>
+</ul>
+<p>NVDA+Alt+Maiusc+B passa automaticamente a «Personalizzato».</p>
+<h2>Da dove NVTable prende le intestazioni</h2>
+<table>
+<tr><th>Dove</th><th>Sicure</th><th>Presunte</th></tr>
+<tr><td>Web</td><td>vere celle di intestazione della pagina</td><td>tabelle senza intestazioni: prima riga o colonna, se contiene solo testo e il resto numeri</td></tr>
+<tr><td>Word</td><td>riga di intestazione, intestazioni fissate con NVDA+Maiusc+C/R (nelle prove non sono arrivate nei documenti Word recenti)</td><td>come nel Web</td></tr>
+<tr><td>Excel</td><td>intestazioni fissate con NVDA+Maiusc+C/R, una <strong>vera tabella di Excel</strong> (Inserisci → Tabella), <strong>riga o colonna bloccata</strong></td><td>prima riga o colonna dell'area dati, se contiene solo testo e il resto numeri</td></tr>
+</table>
+<p>In Excel le intestazioni riconosciute vengono anche <strong>lette dalla voce</strong>. Nel Web e in Word quelle presunte compaiono solo in Braille e in «Dove sono?».</p>
+<h2>Segnala un problema</h2>
+<p>Menu NVDA → Strumenti → <strong>NVTable: segnala un problema</strong>. Descriva che cosa è successo e prema <strong>Invia</strong>. Può indicare un'e-mail per domande. Vengono inviati: versioni del componente, di NVDA e di Windows, lingua, display braille e sintetizzatore. Gli errori del registro di NVDA sono allegati solo se si spunta la casella. Si può assegnare un tasto in Gesti e tasti di immissione → NVTable.</p>
+<h2>Lingue</h2>
+<p>NVTable è disponibile in italiano, tedesco, inglese, spagnolo e francese e segue la lingua impostata in NVDA. Con qualsiasi altra lingua si usa l'inglese.</p>
+<h2>Limiti noti (versione 0.2)</h2>
+<ul>
+<li>Excel solo con il supporto Excel standard di NVDA. L'opzione «Usa UIA per Excel» deve essere disattivata (impostazione predefinita).</li>
+<li>Righe o colonne lunghe: al massimo 50 celle nella vista.</li>
+<li>Celle unite e tabelle annidate non sono ancora state provate a fondo.</li>
+<li>Subito dopo un messaggio (per esempio «Vista riga»), il primo tasto di routing chiude solo il messaggio. È il normale comportamento di NVDA.</li>
+</ul></body></html>

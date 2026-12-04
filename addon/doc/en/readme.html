@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>NVTable</title><style>body{font-family:sans-serif;max-width:50em;margin:auto;line-height:1.5}table{border-collapse:collapse}td,th{border:1px solid #888;padding:.3em .6em;text-align:left}code{font-size:1.1em;white-space:pre-wrap}</style></head><body><h1>NVTable</h1>
+<p>Understand tables well, with speech <strong>and</strong> a braille display, on the web, in Word and in Excel.</p>
+<h2>The idea in one sentence</h2>
+<p>On a braille display space is short, in speech time is short. So you decide <strong>separately</strong> for both whether headers and position appear: <strong>off</strong>, <strong>on change</strong> or <strong>always</strong>.</p>
+<h2>Keys</h2>
+<table>
+<tr><th>Key</th><th>What happens</th></tr>
+<tr><td>NVDA+Alt+B</td><td>Switch the braille view: <strong>cell → row → column</strong></td></tr>
+<tr><td>NVDA+Alt+Shift+B</td><td>Headers on the braille display: on change → always → off</td></tr>
+<tr><td>NVDA+Alt+W</td><td><strong>Where am I?</strong> All headers, position and content (in Excel also the formula). Press twice to read it in a window.</td></tr>
+<tr><td>NVDA+Alt+F</td><td>Excel: report the formula of the cell. Twice: read it in a window.</td></tr>
+</table>
+<p>All keys can be changed under NVDA menu → Preferences → Input gestures → NVTable.</p>
+<p>You move around with the usual NVDA keys:</p>
+<ul>
+<li>Ctrl+Alt+arrows on the web and in Word</li>
+<li>Arrow keys in Excel</li>
+</ul>
+<h2>What the braille display shows</h2>
+<p>Example: a table of marks, cell "Ben" / "Maths" with the value 4.</p>
+<table>
+<tr><th>View</th><th>Braille display</th><th>How to read it</th></tr>
+<tr><td>Cell, headers always</td><td><code>r3c2 Ben Maths: 4</code></td><td>Row 3, column 2, row header Ben, column header Maths, content 4</td></tr>
+<tr><td>Cell, on change, after moving down</td><td><code>Ben: 4</code></td><td>Only the new row header; the column is the same</td></tr>
+<tr><td>Row</td><td><code>Ben: 4 | 2 | 2</code></td><td>The row header first, then all values of the row. The cursor (dots 7 and 8) is at the start of the current cell.</td></tr>
+<tr><td>Column</td><td><code>Maths: 2 | 4 | 1</code></td><td>The column header first, then all values of the column</td></tr>
+<tr><td>Excel with formula</td><td><code>E3 Ben Total: 8 =SUM(B3:D3)</code></td><td>The formula follows the result</td></tr>
+</table>
+<ul>
+<li>The colon separates the headers from the content.</li>
+<li>Cells are separated by a vertical bar with a space before and after. You can change this.</li>
+</ul>
+<p><strong>Routing keys:</strong> in row or column view, the routing key above a value jumps straight to that cell.</p>
+<h2>Profiles</h2>
+<p>NVDA menu → Preferences → Settings → category <strong>NVTable</strong>.</p>
+<table>
+<tr><th>Profile</th><th>Speech</th><th>Braille display</th></tr>
+<tr><td><strong>Learning</strong> (default)</td><td>Headers on change, position on change</td><td>Headers <strong>always</strong>, position always</td></tr>
+<tr><td><strong>Fluent</strong></td><td>Headers on change, position only without headers</td><td>Headers <strong>on change</strong>, position only without headers</td></tr>
+<tr><td><strong>Custom</strong></td><td>Row header, column header and coordinates each on their own</td><td>the same</td></tr>
+</table>
+<p>More options on this page:</p>
+<ul>
+<li>Excel: show the formula on the braille display</li>
+<li>Separator between cells (vertical bar, dots 4-5-6, spaces)</li>
+<li>Guess headers when none are marked</li>
+</ul>
+<p>NVDA+Alt+Shift+B switches to "Custom" automatically.</p>
+<h2>Where NVTable gets the headers from</h2>
+<table>
+<tr><th>Where</th><th>Certain</th><th>Guessed</th></tr>
+<tr><td>Web</td><td>real header cells of the page</td><td>tables without header cells: first row or column, if it holds only text and the rest holds numbers</td></tr>
+<tr><td>Word</td><td>header row, headers set with NVDA+Shift+C/R (did not arrive in newer Word documents in testing)</td><td>as on the web</td></tr>
+<tr><td>Excel</td><td>headers set with NVDA+Shift+C/R, a <strong>real Excel table</strong> (Insert → Table), <strong>frozen row or column</strong></td><td>first row or column of the data area, if it holds only text and the rest holds numbers</td></tr>
+</table>
+<p>In Excel the detected headers are also <strong>spoken</strong>. On the web and in Word, guessed headers appear only on the braille display and in "Where am I?".</p>
+<h2>Report a problem</h2>
+<p>NVDA menu → Tools → <strong>NVTable: Report a problem</strong>. Describe what happened and press <strong>Send</strong>. You may add an e-mail address for questions. Sent along: versions of the add-on, NVDA and Windows, language, braille display and synthesizer. Errors from the NVDA log are only included if you tick the box. You can assign your own key under Input gestures → NVTable.</p>
+<h2>Languages</h2>
+<p>NVTable comes in English, German, Spanish, French and Italian and follows the language set in NVDA. Any other language gets English.</p>
+<h2>Known limits (version 0.2)</h2>
+<ul>
+<li>Excel only with NVDA's standard Excel support. The option "Use UIA for Excel" must be off (the default).</li>
+<li>Long rows or columns: at most 50 cells in the view.</li>
+<li>Merged cells and nested tables are not yet tested thoroughly.</li>
+<li>Right after a message (for example "Row view"), the first routing key only dismisses the message. This is normal NVDA behaviour.</li>
+</ul></body></html>

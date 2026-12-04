@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>NVTable</title><style>body{font-family:sans-serif;max-width:50em;margin:auto;line-height:1.5}table{border-collapse:collapse}td,th{border:1px solid #888;padding:.3em .6em;text-align:left}code{font-size:1.1em;white-space:pre-wrap}</style></head><body><h1>NVTable</h1>
+<p>Tabellen gut verstehen, mit Sprache <strong>und</strong> Braillezeile, in Web, Word und Excel.</p>
+<h2>Die Idee in einem Satz</h2>
+<p>Auf der Braillezeile ist der Platz knapp, in der Sprache die Zeit. Darum stellt man für beide <strong>getrennt</strong> ein, ob Überschriften und Position erscheinen sollen: <strong>aus</strong>, <strong>bei Wechsel</strong> oder <strong>immer</strong>.</p>
+<h2>Die Tasten</h2>
+<table>
+<tr><th>Taste</th><th>Was passiert</th></tr>
+<tr><td>NVDA+Alt+B</td><td>Braille-Ansicht umschalten: <strong>Zelle → Reihe → Spalte</strong></td></tr>
+<tr><td>NVDA+Alt+Umschalt+B</td><td>Überschriften auf der Braillezeile: bei Wechsel → immer → aus</td></tr>
+<tr><td>NVDA+Alt+W</td><td><strong>Wo bin ich?</strong> Alle Überschriften, Position und Inhalt (Excel auch die Formel). Zweimal drücken: zum Nachlesen in einem Fenster.</td></tr>
+<tr><td>NVDA+Alt+F</td><td>Excel: Formel der Zelle sagen. Zweimal: zum Nachlesen.</td></tr>
+</table>
+<p>Alle Tasten lassen sich unter NVDA-Menü → Einstellungen → Tastenbefehle → NVTable ändern.</p>
+<p>Die Tasten zum Bewegen bleiben die gewohnten von NVDA:</p>
+<ul>
+<li>Strg+Alt+Pfeile im Web und in Word</li>
+<li>Pfeiltasten in Excel</li>
+</ul>
+<h2>Was auf der Braillezeile steht</h2>
+<p>Beispiel: Notentabelle, Zelle „Ben“ / „Mathe“ mit dem Wert 4.</p>
+<table>
+<tr><th>Ansicht</th><th>Braillezeile</th><th>So liest man es</th></tr>
+<tr><td>Zelle, Überschriften immer</td><td><code>z3s2 Ben Mathe: 4</code></td><td>Zeile 3, Spalte 2, Reihentitel Ben, Spaltentitel Mathe, Inhalt 4</td></tr>
+<tr><td>Zelle, bei Wechsel – nach unten gegangen</td><td><code>Ben: 4</code></td><td>Nur der neue Reihentitel; die Spalte ist gleich geblieben</td></tr>
+<tr><td>Reihe</td><td><code>Ben: 4 | 2 | 2</code></td><td>Vorne der Reihentitel, dann alle Werte der Reihe. Der Cursor (Punkte 7 und 8) steht am Anfang der aktuellen Zelle.</td></tr>
+<tr><td>Spalte</td><td><code>Mathe: 2 | 4 | 1</code></td><td>Vorne der Spaltentitel, dann alle Werte der Spalte</td></tr>
+<tr><td>Excel mit Formel</td><td><code>E3 Ben Summe: 8 =SUMME(B3:D3)</code></td><td>Die Formel steht hinter dem Ergebnis</td></tr>
+</table>
+<ul>
+<li>Der Doppelpunkt trennt die Titel vom Inhalt.</li>
+<li>Zwischen den Zellen steht ein senkrechter Strich mit Abstand davor und danach. Das lässt sich ändern.</li>
+</ul>
+<p><strong>Routing-Tasten:</strong> In der Reihen- oder Spaltenansicht springt die Routing-Taste über einem Wert direkt in diese Zelle.</p>
+<h2>Profile – damit man nicht alles einzeln stellen muss</h2>
+<p>NVDA-Menü → Einstellungen → Einstellungen → Kategorie <strong>NVTable</strong>.</p>
+<table>
+<tr><th>Profil</th><th>Sprache</th><th>Braillezeile</th></tr>
+<tr><td><strong>Lernen</strong> (Vorgabe)</td><td>Titel bei Wechsel, Position bei Wechsel</td><td>Titel <strong>immer</strong>, Position immer</td></tr>
+<tr><td><strong>Flüssig</strong></td><td>Titel bei Wechsel, Position nur ohne Titel</td><td>Titel <strong>bei Wechsel</strong>, Position nur ohne Titel</td></tr>
+<tr><td><strong>Eigene Einstellung</strong></td><td>Reihentitel, Spaltentitel und Koordinate je einzeln</td><td>ebenso</td></tr>
+</table>
+<p>Weitere Punkte auf der Seite:</p>
+<ul>
+<li>Excel: Formel auf der Braillezeile zeigen</li>
+<li>Trennzeichen zwischen Zellen (senkrechter Strich, Punkte 4-5-6, Leerzeichen)</li>
+<li>Überschriften erraten, wenn keine markiert sind</li>
+</ul>
+<p>Die Taste NVDA+Alt+Umschalt+B stellt automatisch auf „Eigene Einstellung“ um.</p>
+<h2>Woher NVTable die Überschriften kennt</h2>
+<table>
+<tr><th>Wo</th><th>Sicher</th><th>Erraten</th></tr>
+<tr><td>Web</td><td>echte Kopfzellen der Seite</td><td>Tabellen ohne Kopfzellen: erste Reihe/Spalte, wenn dort nur Text steht und im Rest Zahlen</td></tr>
+<tr><td>Word</td><td>Kopfzeile, mit NVDA+Umschalt+C/R festgelegte Titel (in neueren Word-Dokumenten im Test nicht angekommen)</td><td>wie Web</td></tr>
+<tr><td>Excel</td><td>mit NVDA+Umschalt+C/R festgelegte Titel, <strong>echte Excel-Tabelle</strong> (Einfügen → Tabelle), <strong>fixierte Reihe/Spalte</strong></td><td>erste Reihe/Spalte des Datenbereichs, wenn dort nur Text steht und im Rest Zahlen</td></tr>
+</table>
+<p>In Excel kommen auch die erkannten Überschriften in der <strong>Sprache</strong> an. Im Web und in Word gelten erratene Überschriften nur für die Braillezeile und „Wo bin ich?“.</p>
+<h2>Problem melden</h2>
+<p>NVDA-Menü → Werkzeuge → <strong>NVTable: Problem melden</strong>. Beschreiben, was passiert ist, und auf <strong>Senden</strong> drücken. Wer möchte, gibt eine E-Mail für Rückfragen an. Mitgeschickt werden die Versionen von Add-on, NVDA und Windows, Sprache, Braillezeile und Sprachausgabe. Fehler aus dem NVDA-Protokoll gehen nur mit, wenn man es ankreuzt. Eine eigene Taste lässt sich unter Tastenbefehle → NVTable zuweisen.</p>
+<h2>Sprachen</h2>
+<p>NVTable spricht Deutsch, Englisch, Spanisch, Französisch und Italienisch und richtet sich nach der Sprache, die in NVDA eingestellt ist. Bei allen anderen Sprachen ist es Englisch.</p>
+<h2>Bekannte Grenzen (Version 0.2)</h2>
+<ul>
+<li>Excel nur mit der normalen NVDA-Excel-Unterstützung. Die Option „UIA für Excel verwenden“ muss aus sein (so ist es ab Werk).</li>
+<li>Lange Reihen/Spalten: höchstens 50 Zellen in der Ansicht.</li>
+<li>Zusammengeführte Zellen und verschachtelte Tabellen sind noch nicht ausgiebig getestet.</li>
+<li>Direkt nach einer Meldung (z. B. „Reihenansicht“) löscht die erste Routing-Taste nur die Meldung. Das ist normales NVDA-Verhalten.</li>
+</ul></body></html>

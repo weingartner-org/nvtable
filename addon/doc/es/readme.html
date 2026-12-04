@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>NVTable</title><style>body{font-family:sans-serif;max-width:50em;margin:auto;line-height:1.5}table{border-collapse:collapse}td,th{border:1px solid #888;padding:.3em .6em;text-align:left}code{font-size:1.1em;white-space:pre-wrap}</style></head><body><h1>NVTable</h1>
+<p>Entender bien las tablas, con voz <strong>y</strong> pantalla braille, en la web, en Word y en Excel.</p>
+<h2>La idea en una frase</h2>
+<p>En la pantalla braille falta espacio y en la voz falta tiempo. Por eso se decide <strong>por separado</strong> para cada una si aparecen los encabezados y la posición: <strong>desactivado</strong>, <strong>al cambiar</strong> o <strong>siempre</strong>.</p>
+<h2>Las teclas</h2>
+<table>
+<tr><th>Tecla</th><th>Qué ocurre</th></tr>
+<tr><td>NVDA+Alt+B</td><td>Cambiar la vista braille: <strong>celda → fila → columna</strong></td></tr>
+<tr><td>NVDA+Alt+Mayús+B</td><td>Encabezados en la pantalla braille: al cambiar → siempre → desactivado</td></tr>
+<tr><td>NVDA+Alt+W</td><td><strong>¿Dónde estoy?</strong> Todos los encabezados, la posición y el contenido (en Excel también la fórmula). Dos veces: leerlo en una ventana.</td></tr>
+<tr><td>NVDA+Alt+F</td><td>Excel: anunciar la fórmula de la celda. Dos veces: leerla en una ventana.</td></tr>
+</table>
+<p>Todas las teclas se pueden cambiar en menú NVDA → Preferencias → Gestos de entrada → NVTable.</p>
+<p>Para moverse se usan las teclas habituales de NVDA:</p>
+<ul>
+<li>Ctrl+Alt+flechas en la web y en Word</li>
+<li>Flechas en Excel</li>
+</ul>
+<h2>Qué muestra la pantalla braille</h2>
+<p>Ejemplo: tabla de notas, celda «Ben» / «Mates» con el valor 4.</p>
+<table>
+<tr><th>Vista</th><th>Pantalla braille</th><th>Cómo se lee</th></tr>
+<tr><td>Celda, encabezados siempre</td><td><code>f3c2 Ben Mates: 4</code></td><td>Fila 3, columna 2, encabezado de fila Ben, de columna Mates, contenido 4</td></tr>
+<tr><td>Celda, al cambiar, tras bajar</td><td><code>Ben: 4</code></td><td>Solo el nuevo encabezado de fila; la columna no ha cambiado</td></tr>
+<tr><td>Fila</td><td><code>Ben: 4 | 2 | 2</code></td><td>Primero el encabezado de fila y luego todos los valores. El cursor (puntos 7 y 8) está al principio de la celda actual.</td></tr>
+<tr><td>Columna</td><td><code>Mates: 2 | 4 | 1</code></td><td>Primero el encabezado de columna y luego todos los valores</td></tr>
+<tr><td>Excel con fórmula</td><td><code>E3 Ben Total: 8 =SUMA(B3:D3)</code></td><td>La fórmula va detrás del resultado</td></tr>
+</table>
+<ul>
+<li>Los dos puntos separan los encabezados del contenido.</li>
+<li>Las celdas se separan con una barra vertical con un espacio antes y otro después. Se puede cambiar.</li>
+</ul>
+<p><strong>Teclas de routing:</strong> en la vista de fila o de columna, la tecla situada sobre un valor salta directamente a esa celda.</p>
+<h2>Perfiles</h2>
+<p>Menú NVDA → Preferencias → Opciones → categoría <strong>NVTable</strong>.</p>
+<table>
+<tr><th>Perfil</th><th>Voz</th><th>Pantalla braille</th></tr>
+<tr><td><strong>Aprendizaje</strong> (predeterminado)</td><td>Encabezados al cambiar, posición al cambiar</td><td>Encabezados <strong>siempre</strong>, posición siempre</td></tr>
+<tr><td><strong>Fluido</strong></td><td>Encabezados al cambiar, posición solo sin encabezados</td><td>Encabezados <strong>al cambiar</strong>, posición solo sin encabezados</td></tr>
+<tr><td><strong>Personalizado</strong></td><td>Encabezado de fila, de columna y coordenadas, cada uno por separado</td><td>igual</td></tr>
+</table>
+<p>Más opciones en esta página:</p>
+<ul>
+<li>Excel: mostrar la fórmula en la pantalla braille</li>
+<li>Separador entre celdas (barra vertical, puntos 4-5-6, espacios)</li>
+<li>Deducir los encabezados cuando no estén marcados</li>
+</ul>
+<p>NVDA+Alt+Mayús+B pasa automáticamente a «Personalizado».</p>
+<h2>De dónde saca NVTable los encabezados</h2>
+<table>
+<tr><th>Dónde</th><th>Seguro</th><th>Deducido</th></tr>
+<tr><td>Web</td><td>celdas de encabezado reales de la página</td><td>tablas sin ellas: primera fila o columna, si solo tiene texto y el resto tiene números</td></tr>
+<tr><td>Word</td><td>fila de encabezado, encabezados fijados con NVDA+Mayús+C/R (en las pruebas no llegaron en documentos de Word recientes)</td><td>como en la web</td></tr>
+<tr><td>Excel</td><td>encabezados fijados con NVDA+Mayús+C/R, una <strong>tabla de Excel</strong> (Insertar → Tabla), <strong>fila o columna inmovilizada</strong></td><td>primera fila o columna del área de datos, si solo tiene texto y el resto tiene números</td></tr>
+</table>
+<p>En Excel los encabezados detectados también se <strong>anuncian por voz</strong>. En la web y en Word, los deducidos solo aparecen en braille y en «¿Dónde estoy?».</p>
+<h2>Informar de un problema</h2>
+<p>Menú NVDA → Herramientas → <strong>NVTable: informar de un problema</strong>. Describa lo ocurrido y pulse <strong>Enviar</strong>. Puede indicar un correo para preguntas. Se envían las versiones del complemento, NVDA y Windows, el idioma, la línea braille y el sintetizador. Los errores del registro de NVDA solo se incluyen si marca la casilla. Puede asignar una tecla en Gestos de entrada → NVTable.</p>
+<h2>Idiomas</h2>
+<p>NVTable está en español, alemán, inglés, francés e italiano y sigue el idioma configurado en NVDA. Con cualquier otro idioma se usa el inglés.</p>
+<h2>Límites conocidos (versión 0.2)</h2>
+<ul>
+<li>Excel solo con el soporte estándar de NVDA. La opción «Usar UIA para Excel» debe estar desactivada (así viene).</li>
+<li>Filas o columnas largas: como máximo 50 celdas en la vista.</li>
+<li>Las celdas combinadas y las tablas anidadas aún no se han probado a fondo.</li>
+<li>Justo después de un mensaje (por ejemplo «Vista de fila»), la primera tecla de routing solo cierra el mensaje. Es el comportamiento normal de NVDA.</li>
+</ul></body></html>

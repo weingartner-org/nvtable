@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "On change"
+msgstr "Bei Wechsel"
+
+msgid "Always"
+msgstr "Immer"
+
+msgid "Only without headers"
+msgstr "Nur ohne Überschriften"
+
+msgid "Cell view"
+msgstr "Zellansicht"
+
+msgid "Row view"
+msgstr "Reihenansicht"
+
+msgid "Column view"
+msgstr "Spaltenansicht"
+
+msgid "Vertical bar"
+msgstr "Senkrechter Strich"
+
+msgid "Dots 4-5-6"
+msgstr "Punkte 4-5-6"
+
+msgid "Spaces"
+msgstr "Leerzeichen"
+
+msgid "Learning"
+msgstr "Lernen"
+
+msgid "Fluent"
+msgstr "Flüssig"
+
+msgid "Custom"
+msgstr "Eigene Einstellung"
+
+msgid "Row header"
+msgstr "Reihentitel"
+
+msgid "Column header"
+msgstr "Spaltentitel"
+
+msgid "Coordinates"
+msgstr "Koordinate"
+
+msgid "&Profile:"
+msgstr "&Profil:"
+
+msgid "Speech"
+msgstr "Sprache"
+
+msgid "Braille"
+msgstr "Braille"
+
+msgid "Excel: show &formula on the braille display"
+msgstr "Excel: &Formel auf der Braillezeile zeigen"
+
+msgid "&Separator between cells:"
+msgstr "&Trennzeichen zwischen Zellen:"
+
+msgid "&Guess headers when none are marked"
+msgstr "Überschriften &erraten, wenn keine markiert sind"
+
+msgid "Switch the braille table view: cell, row, column"
+msgstr "Braille-Tabellenansicht umschalten: Zelle, Reihe, Spalte"
+
+msgid "Headers on the braille display: on change, always, off (switches to custom settings)"
+msgstr "Überschriften auf der Braillezeile: bei Wechsel, immer, aus (stellt auf eigene Einstellung um)"
+
+msgid "Braille headers: {level}"
+msgstr "Braille-Überschriften: {level}"
+
+msgid "Where am I: all headers, position, content and formula. Twice: show in a window"
+msgstr "Wo bin ich: alle Überschriften, Position, Inhalt und Formel. Zweimal: zum Nachlesen"
+
+msgid "blank"
+msgstr "leer"
+
+msgid "Formula {formula}"
+msgstr "Formel {formula}"
+
+msgid "Not in a table"
+msgstr "Nicht in einer Tabelle"
+
+msgid "Row {row}, column {column}"
+msgstr "Zeile {row}, Spalte {column}"
+
+msgid "Excel: report the formula of the current cell. Twice: show in a window"
+msgstr "Excel: Formel der aktuellen Zelle sagen. Zweimal: zum Nachlesen"
+
+msgid "Not an Excel cell"
+msgstr "Keine Excel-Zelle"
+
+msgid "No formula"
+msgstr "Keine Formel"
+
+msgid "r{row}"
+msgstr "z{row}"
+
+msgid "c{column}"
+msgstr "s{column}"

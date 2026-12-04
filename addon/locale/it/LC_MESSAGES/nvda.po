@@ -1,0 +1,109 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+
+msgid "Off"
+msgstr "Disattivato"
+
+msgid "On change"
+msgstr "Al cambio"
+
+msgid "Always"
+msgstr "Sempre"
+
+msgid "Only without headers"
+msgstr "Solo senza intestazioni"
+
+msgid "Cell view"
+msgstr "Vista cella"
+
+msgid "Row view"
+msgstr "Vista riga"
+
+msgid "Column view"
+msgstr "Vista colonna"
+
+msgid "Vertical bar"
+msgstr "Barra verticale"
+
+msgid "Dots 4-5-6"
+msgstr "Punti 4-5-6"
+
+msgid "Spaces"
+msgstr "Spazi"
+
+msgid "Learning"
+msgstr "Apprendimento"
+
+msgid "Fluent"
+msgstr "Scorrevole"
+
+msgid "Custom"
+msgstr "Personalizzato"
+
+msgid "Row header"
+msgstr "Intestazione di riga"
+
+msgid "Column header"
+msgstr "Intestazione di colonna"
+
+msgid "Coordinates"
+msgstr "Coordinate"
+
+msgid "&Profile:"
+msgstr "&Profilo:"
+
+msgid "Speech"
+msgstr "Voce"
+
+msgid "Braille"
+msgstr "Braille"
+
+msgid "Excel: show &formula on the braille display"
+msgstr "Excel: mostra la &formula sul display Braille"
+
+msgid "&Separator between cells:"
+msgstr "&Separatore tra le celle:"
+
+msgid "&Guess headers when none are marked"
+msgstr "&Indovina le intestazioni quando non sono definite"
+
+msgid "Switch the braille table view: cell, row, column"
+msgstr "Cambia la vista Braille delle tabelle: cella, riga, colonna"
+
+msgid "Headers on the braille display: on change, always, off (switches to custom settings)"
+msgstr "Intestazioni sul display Braille: al cambio, sempre, disattivato (passa al profilo personalizzato)"
+
+msgid "Braille headers: {level}"
+msgstr "Intestazioni in Braille: {level}"
+
+msgid "Where am I: all headers, position, content and formula. Twice: show in a window"
+msgstr "Dove sono: tutte le intestazioni, posizione, contenuto e formula. Due volte: mostra in una finestra"
+
+msgid "blank"
+msgstr "vuota"
+
+msgid "Formula {formula}"
+msgstr "Formula {formula}"
+
+msgid "Not in a table"
+msgstr "Non in una tabella"
+
+msgid "Row {row}, column {column}"
+msgstr "Riga {row}, colonna {column}"
+
+msgid "Excel: report the formula of the current cell. Twice: show in a window"
+msgstr "Excel: leggi la formula della cella corrente. Due volte: mostra in una finestra"
+
+msgid "Not an Excel cell"
+msgstr "Non è una cella di Excel"
+
+msgid "No formula"
+msgstr "Nessuna formula"
+
+msgid "r{row}"
+msgstr "r{row}"
+
+msgid "c{column}"
+msgstr "c{column}"
