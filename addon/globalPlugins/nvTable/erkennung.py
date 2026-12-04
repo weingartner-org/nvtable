@@ -1,4 +1,4 @@
-# Copyright (C) 2026 openlearnspace.org
+# Copyright (C) 2026 Johannes Weingartner
 # SPDX-License-Identifier: GPL-2.0-or-later
 # NVTable: Erkennen, ob eine Tabelle Überschriften hat, wenn keine markiert sind.
 # Regel: Eine Reihe bzw. Spalte gilt als Überschrift, wenn sie nur Text enthält

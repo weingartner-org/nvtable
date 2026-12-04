@@ -1,4 +1,4 @@
-# Copyright (C) 2026 openlearnspace.org
+# Copyright (C) 2026 Johannes Weingartner
 # SPDX-License-Identifier: GPL-2.0-or-later
 # Problem melden - dieselbe Datei in den NVDA-Add-ons von openlearnspace.org.
 # GNU General Public License, Version 2 oder später.

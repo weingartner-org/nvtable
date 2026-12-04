@@ -75,7 +75,7 @@ Menu NVDA → Strumenti → **NVTable: segnala un problema**. Descriva che cosa 
 
 NVTable è disponibile in italiano, tedesco, inglese, spagnolo e francese e segue la lingua impostata in NVDA. Con qualsiasi altra lingua si usa l'inglese.
 
-## Limiti noti (versione 0.2)
+## Limiti noti (versione 1.1)
 
 - Excel solo con il supporto Excel standard di NVDA. L'opzione «Usa UIA per Excel» deve essere disattivata (impostazione predefinita).
 - Righe o colonne lunghe: al massimo 50 celle nella vista.

@@ -75,7 +75,7 @@ NVDA-Menü → Werkzeuge → **NVTable: Problem melden**. Beschreiben, was passi
 
 NVTable spricht Deutsch, Englisch, Spanisch, Französisch und Italienisch und richtet sich nach der Sprache, die in NVDA eingestellt ist. Bei allen anderen Sprachen ist es Englisch.
 
-## Bekannte Grenzen (Version 0.2)
+## Bekannte Grenzen (Version 1.1)
 
 - Excel nur mit der normalen NVDA-Excel-Unterstützung. Die Option „UIA für Excel verwenden“ muss aus sein (so ist es ab Werk).
 - Lange Reihen/Spalten: höchstens 50 Zellen in der Ansicht.

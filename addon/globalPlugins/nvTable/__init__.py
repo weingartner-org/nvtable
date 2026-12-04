@@ -1,4 +1,4 @@
-# Copyright (C) 2026 openlearnspace.org
+# Copyright (C) 2026 Johannes Weingartner
 # SPDX-License-Identifier: GPL-2.0-or-later
 # NVTable: Tabellen auf der Braillezeile und in der Sprache – getrennt einstellbar.
 # Web (Lesemodus), Word und Excel.

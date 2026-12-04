@@ -1,4 +1,4 @@
-# Copyright (C) 2026 openlearnspace.org
+# Copyright (C) 2026 Johannes Weingartner
 # SPDX-License-Identifier: GPL-2.0-or-later
 # NVTable: Einstellungen, Profile und die Einstellungsseite in NVDA.
 # Sprache und Braille haben getrennte Werte. Damit es einfach bleibt, gibt es zwei fertige Profile.

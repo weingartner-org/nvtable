@@ -1,4 +1,4 @@
-# Copyright (C) 2026 openlearnspace.org
+# Copyright (C) 2026 Johannes Weingartner
 # SPDX-License-Identifier: GPL-2.0-or-later
 # NVTable: Eingriffe in Sprache und Braille für Tabellen in Dokumenten (Lesemodus im Web, Word).
 # Excel steht in excel.py, nutzt aber das Gedächtnis und die Regeln von hier.

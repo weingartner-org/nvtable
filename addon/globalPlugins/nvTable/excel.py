@@ -1,4 +1,4 @@
-# Copyright (C) 2026 openlearnspace.org
+# Copyright (C) 2026 Johannes Weingartner
 # SPDX-License-Identifier: GPL-2.0-or-later
 # NVTable: Excel. Excel-Zellen sind eigene NVDA-Objekte (keine Textdokumente).
 # - Überschriften: NVDAs festgelegte Titel, sonst Excel-Tabelle, fixierte Bereiche oder Raten (erkennung.py).

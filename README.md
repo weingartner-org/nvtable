@@ -75,7 +75,7 @@ NVDA menu → Tools → **NVTable: Report a problem**. Describe what happened an
 
 NVTable comes in English, German, Spanish, French and Italian and follows the language set in NVDA. Any other language gets English.
 
-## Known limits (version 0.2)
+## Known limits (version 1.1)
 
 - Excel only with NVDA's standard Excel support. The option "Use UIA for Excel" must be off (the default).
 - Long rows or columns: at most 50 cells in the view.
